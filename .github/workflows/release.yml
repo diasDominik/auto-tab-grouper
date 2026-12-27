@@ -69,7 +69,7 @@ jobs:
         run: node tools/build-package.mjs
 
       - name: Upload package artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: auto-tab-grouper-v${{ steps.manifest.outputs.version }}
           path: dist/*.zip
@@ -79,7 +79,7 @@ jobs:
       # The listing images are not part of the upload ZIP, but they are what
       # you fill the store listing in with, so ship them alongside.
       - name: Upload store listing images
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: store-listing-images-v${{ steps.manifest.outputs.version }}
           path: store-assets/*.png
