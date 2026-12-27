@@ -19,7 +19,7 @@
   "license": "Apache-2.0",
   "type": "module",
   "devDependencies": {
-    "eslint": "^9.35.0",
+    "eslint": "^10.0.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.12.0",
     "prettier": "^3.6.2"
